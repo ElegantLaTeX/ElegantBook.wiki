@@ -1,14 +1,22 @@
-This template was originally designed to take notes and was conceived in 2013. In the ﬁrst version, we designed a series of beautiful theorem environments and introduced 3 different color themes. But when taking notes using this template, we found there were so many theorem blocks which makes the notes not pretty. So we decided to update the ElegantNote to the ElegantBook template. The design of ElegantNote stopped there.
+On the occasion of this release, we, ElegantLaTeX Program, want to reintroduce our work to you. We are committed to creating a series of beautiful, elegant, easy to use LaTeX templates for users. The ElegantLaTeX is currently composed of [ElegantNote](https://github.com/ElegantLaTeX/ElegantNote), [ElegantBook](https://github.com/ElegantLaTeX/ElegantBook), [ElegantPaper](https://github.com/ElegantLaTeX/ElegantPaper) for typesetting notes, books, and working papers respectively.
 
-In 2018, after being "urged" by some users, ElegantBook received a major update, the original ﬂoating theorem environments are rewritten with tcolorbox package. After that, we want to completely redesign the ElegantNote template. We are in favor of more compact, simpler theorem environments, and aim to design an Elegant LaTeX template which is more suitable for note taking and note reading.
+The latest version is available on [Github:ElegantBook/releases](https://github.com/ElegantLaTeX/ElegantBook/releases). This guide describes some settings of this template and how to use it. If you have any other questions, suggestions or comments, please feel free to contact us.
 
-With the advice and inspiration of some friends, we redesigned the new ElegantNote template based on the Standard LaTeX article class! The new template has the following features:
+## ElegantBook Updates
 
-+ good for eye mode: with green page color;
-+ different devices: Pad (default), Kindle, PC (double-page) and normal (A4);
-+ 5 color themes: green (default), cyan, blue, sakura, black;
-+ languages support: Chinese (default), English;
-+ support `PDFLaTeX` and `XeLaTeX` ;
-+ prettier captions, list environments, and uniﬁed fonts.
+Over these years, we’ve received a lot of feedback from users, with major issues related to font installation, coding support, theorem class environments ﬂoats, theorem cross-page, cross-references, and etc. We really think about these problems, it wasn’t elegant to let the user install the font for visual beauty since users got into a lot of trouble, which went against the concept of our template. So we’ve removed that from the new version, users don’t have to install any fonts. Let’s take a look at the ElegantBook template 3.x updates:
+
+1. Remove custom font settings and use the `ctex` package or system font instead;
+2. Add English and Chinese modes（`lang=cn/en`);
+3. `PDFLaTeX` and `XeLaTeX` Support;
+4. Use the `tcolorbox` package to re-written the theorem class environments, which can span over pages;
+5. Theorem class environments name updated, and cross-references fixed;
+6. Color name updated, link color unified;
+7. New ElegantLaTeX Logo;
+8. New cover and decorations, remove the watermark;
+9. Fix appendix;
+10. Add gray theme: `color=plain`;
+11. Add code highlighting;
+12. Beautify the list environment.
 
 ____

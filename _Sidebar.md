@@ -21,14 +21,18 @@
 ## English Version
 
 * [Introduction](https://github.com/ElegantLaTeX/ElegantBook/wiki/Introduction)
-* Features Overview
+* How To Use
     * [Installation](https://github.com/ElegantLaTeX/ElegantBook/wiki/Installation)
-    * [Good for Eye Mode](https://github.com/ElegantLaTeX/ElegantBook/wiki/GoodforEyeMode)
-    * [Device Options](https://github.com/ElegantLaTeX/ElegantBook/wiki/DeviceOptions)
+    * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantBook/wiki/CompilationMethods)
+    * [Languages](https://github.com/ElegantLaTeX/ElegantBook/wiki/Languages)
     * [Color Themes](https://github.com/ElegantLaTeX/ElegantBook/wiki/ColorThemes)
     * [Languages](https://github.com/ElegantLaTeX/ElegantBook/wiki/Languages)
-    * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantBook/wiki/CompilationMethods)
+    * [Display Styles](https://github.com/ElegantLaTeX/ElegantBook/wiki/DisplayStyles)
     * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantBook/wiki/TheoremClassEnvironments)
+    * [Cover and Logo](https://github.com/ElegantLaTeX/ElegantBook/wiki/CoverLogo)
+    * [Lists](https://github.com/ElegantLaTeX/ElegantBook/wiki/Lists)
+    * [Bibliography](https://github.com/ElegantLaTeX/ElegantBook/wiki/Bibliography)
+    * [Preface](https://github.com/ElegantLaTeX/ElegantBook/wiki/Preface)
 * [Minimal Example](https://github.com/ElegantLaTeX/ElegantBook/wiki/MinimalExample)
 * Author
     * [Github](https://github.com/EthanDeng)
@@ -37,7 +41,7 @@
 ## Links/相关链接
 
 * [Github](https://github.com/ElegantLaTeX/ElegantBook)
-* [CTAN](https://ctan.org/pkg/elegantnote)
+* [CTAN](https://ctan.org/pkg/elegantbook)
 * [Email](mailto:elegantlatex2e@gmail.com)
 * [Issues](https://github.com/ElegantLaTeX/ElegantBook/issues/new)
 * [Pull Request](https://github.com/ElegantLaTeX/ElegantBook/compare)
