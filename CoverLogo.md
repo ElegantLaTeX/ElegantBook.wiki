@@ -2,4 +2,4 @@ The cover image used in this template is from [pixabay.com](https://pixabay.com/
 
 This Logo ratio is 1:1, that is square picture. In the replacement of the picture, please choose the appropriate picture to replace.
 
-<a name="myfootnote1">1</a>: Thank ChinaTEX for providing free image source site, and [pexels.com](https://www.pexels.com/) is also recommended.
+<a name="myfootnote1">1</a>: Thank ChinaTeX for providing free image source site, and [pexels.com](https://www.pexels.com/) is also recommended.

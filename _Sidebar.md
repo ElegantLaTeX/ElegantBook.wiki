@@ -13,6 +13,7 @@
     * [参考文献](https://github.com/ElegantLaTeX/ElegantBook/wiki/参考文献)
     * [添加序章](https://github.com/ElegantLaTeX/ElegantBook/wiki/添加序章)
 * [示例](https://github.com/ElegantLaTeX/ElegantBook/wiki/最小示例)
+* [跨版本转换](https://github.com/ElegantLaTeX/ElegantBook/wiki/转换)
 * 作者
     * [Github](https://github.com/EthanDeng)
     * [个人主页](https://ddswhu.me/)
