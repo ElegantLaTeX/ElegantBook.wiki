@@ -19,6 +19,7 @@
 12. 自定义环境
 
 **第一步，名字替换：**
+
     + `newdef` 改为 `definition`
     + `newthem` 改为 `theorem`
     + `newlemma` 改为 `lemma`
