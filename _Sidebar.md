@@ -29,30 +29,31 @@
 
 
 ## English Version
-
 * [Introduction](https://github.com/ElegantLaTeX/ElegantBook/wiki/Introduction)
-* How To Use
-    * [Installation and Update](https://github.com/ElegantLaTeX/ElegantBook/wiki/Installation)
-    * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantBook/wiki/CompilationMethods)
+	* [Installation](https://github.com/ElegantLaTeX/ElegantBook/wiki/Installation)
+	* [Updates](https://github.com/ElegantLaTeX/ElegantBook/wiki/Updates)
+	* [User's Selected Works Plan](https://github.com/ElegantLaTeX/ElegantBook/wiki/UserSelectedWorksPlan)
+	* [About Pull Request](https://github.com/ElegantLaTeX/ElegantBook/wiki/AboutPullRequest)
+	* [Recruit Support Members](https://github.com/ElegantLaTeX/ElegantBook/wiki/RecruitSupportMembers)
+	* [Acknowledgement](https://github.com/ElegantLaTeX/ElegantBook/wiki/Acknowledgement)
+* [How To Use](https://github.com/ElegantLaTeX/ElegantBook/wiki/HowToUse)
     * [Languages](https://github.com/ElegantLaTeX/ElegantBook/wiki/Languages)
+	* [Device Mode Option](https://github.com/ElegantLaTeX/ElegantBook/wiki/DeviceModeOption)
     * [Color Themes](https://github.com/ElegantLaTeX/ElegantBook/wiki/ColorThemes)
     * [Display Styles](https://github.com/ElegantLaTeX/ElegantBook/wiki/DisplayStyles)
     * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantBook/wiki/TheoremClassEnvironments)
+    * [Base Hide Option](https://github.com/ElegantLaTeX/ElegantBook/wiki/BaseHideOption)
     * [Cover and Logo](https://github.com/ElegantLaTeX/ElegantBook/wiki/CoverLogo)
     * [Lists](https://github.com/ElegantLaTeX/ElegantBook/wiki/Lists)
     * [Bibliography](https://github.com/ElegantLaTeX/ElegantBook/wiki/Bibliography)
     * [Preface](https://github.com/ElegantLaTeX/ElegantBook/wiki/Preface)
-    * [Device Mode Option](https://github.com/ElegantLaTeX/ElegantBook/wiki/DeviceModeOption)
-    * [Base Hide Option](https://github.com/ElegantLaTeX/ElegantBook/wiki/BaseHideOption)
+	* [Chapter Summary](https://github.com/ElegantLaTeX/ElegantBook/wiki/IntroductionEnvironment)
+	* [Problem Set](https://github.com/ElegantLaTeX/ElegantBook/wiki/ProblemSet)
 * [Minimal Example](https://github.com/ElegantLaTeX/ElegantBook/wiki/MinimalExample)
-* [Problem Set](https://github.com/ElegantLaTeX/ElegantBook/wiki/ProblemSet)
 * Author
     * [Github](https://github.com/EthanDeng)
     * [Homepage](https://ddswhu.me/)
-* [User's Selected Works Plan](https://github.com/ElegantLaTeX/ElegantBook/wiki/UserSelectedWorksPlan)
-* [About Pull Request](https://github.com/ElegantLaTeX/ElegantBook/wiki/AboutPullRequest)
-* [Recruit Support Members](https://github.com/ElegantLaTeX/ElegantBook/wiki/RecruitSupportMembers)
-* [Acknowledgement](https://github.com/ElegantLaTeX/ElegantBook/wiki/Acknowledgement)
+
 
 ## Links/相关链接
 
