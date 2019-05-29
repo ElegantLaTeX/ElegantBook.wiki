@@ -2,11 +2,11 @@ We create a introduction environment to display the structure of chapter. The ba
 
 ```latex
 \begin{introduction}
-	\item Definition of Theorem
-	\item Ask for help
-	\item Optimization Problem
-	\item Property of Cauchy Series
-	\item Angle of Corner
+  \item Definition of Theorem
+  \item Ask for help
+  \item Optimization Problem
+  \item Property of Cauchy Series
+  \item Angle of Corner
 \end{introduction}
 ```
 
