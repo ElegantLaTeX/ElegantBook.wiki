@@ -1,17 +1,25 @@
 ## 中文版本
 
 * [模板介绍](https://github.com/ElegantLaTeX/ElegantBook/wiki/介绍)
-* 模板使用
-    * [安装说明](https://github.com/ElegantLaTeX/ElegantBook/wiki/安装)
-    * [编译方式](https://github.com/ElegantLaTeX/ElegantBook/wiki/编译方式)
+	* [安装与更新](https://github.com/ElegantLaTeX/ElegantBook/wiki/安装)
+	* [更新说明](https://github.com/ElegantLaTeX/ElegantBook/wiki/更新说明)
+	* [用户作品计划](https://github.com/ElegantLaTeX/ElegantBook/wiki/用户作品计划)
+	* [关于提交](https://github.com/ElegantLaTeX/ElegantBook/wiki/关于提交)
+	* [协作人员招募](https://github.com/ElegantLaTeX/ElegantBook/wiki/协作人员招募)
+	* [致谢](https://github.com/ElegantLaTeX/ElegantBook/wiki/致谢)
+* [模板使用](https://github.com/ElegantLaTeX/ElegantBook/wiki/使用)
     * [语言模式](https://github.com/ElegantLaTeX/ElegantBook/wiki/语言模式)
+	* [设备选项](https://github.com/ElegantLaTeX/ElegantBook/wiki/设备选项)
     * [颜色主题](https://github.com/ElegantLaTeX/ElegantBook/wiki/颜色主题)
     * [显示风格](https://github.com/ElegantLaTeX/ElegantBook/wiki/显示风格)
     * [定理类环境](https://github.com/ElegantLaTeX/ElegantBook/wiki/定理类环境)
+	* [装饰物](https://github.com/ElegantLaTeX/ElegantBook/wiki/装饰物)
     * [封面徽标](https://github.com/ElegantLaTeX/ElegantBook/wiki/封面徽标)
     * [列表环境](https://github.com/ElegantLaTeX/ElegantBook/wiki/列表环境)
     * [参考文献](https://github.com/ElegantLaTeX/ElegantBook/wiki/参考文献)
     * [添加序章](https://github.com/ElegantLaTeX/ElegantBook/wiki/添加序章)
+	* [章节摘要](https://github.com/ElegantLaTeX/ElegantBook/wiki/章节摘要)
+	* [章后习题](https://github.com/ElegantLaTeX/ElegantBook/wiki/章后习题)	
 * [示例](https://github.com/ElegantLaTeX/ElegantBook/wiki/最小示例)
 * [跨版本转换](https://github.com/ElegantLaTeX/ElegantBook/wiki/convert)
 * 作者
@@ -19,25 +27,32 @@
     * [个人主页](https://ddswhu.me/)
 
 
+
 ## English Version
 
 * [Introduction](https://github.com/ElegantLaTeX/ElegantBook/wiki/Introduction)
 * How To Use
-    * [Installation](https://github.com/ElegantLaTeX/ElegantBook/wiki/Installation)
+    * [Installation and Update](https://github.com/ElegantLaTeX/ElegantBook/wiki/Installation)
     * [Compilation Methods](https://github.com/ElegantLaTeX/ElegantBook/wiki/CompilationMethods)
     * [Languages](https://github.com/ElegantLaTeX/ElegantBook/wiki/Languages)
     * [Color Themes](https://github.com/ElegantLaTeX/ElegantBook/wiki/ColorThemes)
-    * [Languages](https://github.com/ElegantLaTeX/ElegantBook/wiki/Languages)
     * [Display Styles](https://github.com/ElegantLaTeX/ElegantBook/wiki/DisplayStyles)
     * [Theorem Class Environments](https://github.com/ElegantLaTeX/ElegantBook/wiki/TheoremClassEnvironments)
     * [Cover and Logo](https://github.com/ElegantLaTeX/ElegantBook/wiki/CoverLogo)
     * [Lists](https://github.com/ElegantLaTeX/ElegantBook/wiki/Lists)
     * [Bibliography](https://github.com/ElegantLaTeX/ElegantBook/wiki/Bibliography)
     * [Preface](https://github.com/ElegantLaTeX/ElegantBook/wiki/Preface)
+    * [Device Mode Option](https://github.com/ElegantLaTeX/ElegantBook/wiki/DeviceModeOption)
+    * [Base Hide Option](https://github.com/ElegantLaTeX/ElegantBook/wiki/BaseHideOption)
 * [Minimal Example](https://github.com/ElegantLaTeX/ElegantBook/wiki/MinimalExample)
+* [Problem Set](https://github.com/ElegantLaTeX/ElegantBook/wiki/ProblemSet)
 * Author
     * [Github](https://github.com/EthanDeng)
     * [Homepage](https://ddswhu.me/)
+* [User's Selected Works Plan](https://github.com/ElegantLaTeX/ElegantBook/wiki/UserSelectedWorksPlan)
+* [About Pull Request](https://github.com/ElegantLaTeX/ElegantBook/wiki/AboutPullRequest)
+* [Recruit Support Members](https://github.com/ElegantLaTeX/ElegantBook/wiki/RecruitSupportMembers)
+* [Acknowledgement](https://github.com/ElegantLaTeX/ElegantBook/wiki/Acknowledgement)
 
 ## Links/相关链接
 
