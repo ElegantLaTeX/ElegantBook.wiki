@@ -37,7 +37,7 @@
     * [Updates Instruction](https://github.com/ElegantLaTeX/ElegantBook/wiki/1.1_Updates)
 	* [Installation & Update](https://github.com/ElegantLaTeX/ElegantBook/wiki/1.2_Installation)
     * [Online Usage of Templates](https://github.com/ElegantLaTeX/ElegantBook/wiki/1.3_OnlineUsage)
-	* [User's Selected Works Plan](https://github.com/ElegantLaTeX/ElegantBook/wiki/User Selected Works Plan.md)
+	* [User's Selected Works Plan](https://github.com/ElegantLaTeX/ElegantBook/wiki/UserSelectedWorksPlan.md)
 	* [About Pull Request](https://github.com/ElegantLaTeX/ElegantBook/wiki/1.5_AboutPullRequest)
 	* [Recruit Support Members](https://github.com/ElegantLaTeX/ElegantBook/wiki/1.6_RecruitSupportMembers)
 	* [Acknowledgement](https://github.com/ElegantLaTeX/ElegantBook/wiki/1.7_Acknowledgement)
