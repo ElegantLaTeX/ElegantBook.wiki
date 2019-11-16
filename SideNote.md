@@ -1,4 +1,4 @@
-In the version 3.08, we introduced the `marginpar=margintrue` and the test command `\elegantpar`, but it brings a lot of problems. We decided to remove it in 3.09 and will not introduce it back into the book template until the marginpar command is substantially optimized. I am very sorry for the inconvenience. However, we still leave the marginpar option, and you can use `marginpar=margintrue` to get the margins on the right side of the page. Then use the system command of `\marginpar` or the macro package of `marginnote` in `\marginnote` command. 
+In the version 3.08, we introduced the `marginpar=margintrue` and the test command `\elegantpar`, but it brings a lot of problems. We decided to remove it in 3.09 and will not introduce it back into the book template until the marginpar command is substantially optimized. I am very sorry for the inconvenience. However, we still leave the marginpar option, and you can use `marginpar=margintrue` to get the margins on the right side of the page. Then use the system command of `\marginpar` or the macro package of `marginnote` in `\marginnote` command.
 
 **Notice** When using marginpar, we need to note that the text and formula can be used directly in the marginpar.
 
@@ -8,9 +8,9 @@ In the version 3.08, we introduced the `marginpar=margintrue` and the test comma
 
 % equation
 \marginpar{
-	\begin{equation}
-		a^2 + b^2 = c^2
-	\end{equation}
+  \begin{equation}
+    a^2 + b^2 = c^2
+  \end{equation}
 }
 ```
 
@@ -19,20 +19,17 @@ However, the floating body (table, picture) should be noted that the floating bo
 ```tex
 % graph with centerline command
 \marginpar{
-	\centerline{
-		\includegraphics[width=0.2\textwidth]{logo.png}
-	}
-	\captionof{figure}{your figure caption}
+  \centerline{
+    \includegraphics[width=0.2\textwidth]{logo.png}
+  }
+  \captionof{figure}{your figure caption}
 }
 
 % graph with center environment
 \marginpar{
-	\begin{center}
-		\includegraphics[width=0.2\textwidth]{logo.png}
-		\captionof{figure}{your figure caption}
-	\end{center}
+  \begin{center}
+    \includegraphics[width=0.2\textwidth]{logo.png}
+    \captionof{figure}{your figure caption}
+  \end{center}
 }
 ```
-
-
-

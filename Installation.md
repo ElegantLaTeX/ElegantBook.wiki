@@ -4,7 +4,7 @@ For portable version, simply download lastest ElegantBook-master from Github or 
 
 If you are a TeX Live 2019 user, using the `tlshell` of TeX Live 2019 direct installation package is strongly recommended. Simply search and open `tlshell`, click on `File -> Load Default Repository` or customize repository by Options. Wait till the repository loads successfully, search elegantbook by name, installation and update is just a click away.
 
-![](https://raw.githubusercontent.com/wiki/izinngo/public/image/tlshell.png)
+![](./tlshell.png)
 
 If you are a TeX Live 2018 user and would like to update to TeX Live 2019, the official solution is to uninstall 2018. If you want to save the bother of uninstallation and installation, please copy `elegantbook.cls` to the installation directory of TeX Live 2018 (default: `C:\texlive\2018\texmf-dist\tex\latex\elegantbook` ), run `texhash` in cmd.
 
@@ -18,4 +18,3 @@ Considering the online usage of the templates, all the templates are available o
 Those who enjoy smooth network may feel free to use the templates without TEX Live and to visit
 your documents anywhere anytime. Search `elegantlatex` on Overleaf or visit [search result](https://www.overleaf.com/latex/templates?addsearch=elegantlatex),
 choose the one you prefer and save it to your account, then you can edit yourself or corporat with others if you like. For more information about Overleaf, please refer to Overleaf OG.
-

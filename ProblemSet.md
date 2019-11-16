@@ -13,6 +13,3 @@ And you will get:
 ![](./problemset2.png)
 
 **Notice** If you want to customize the title of  `probleset`, please change the optional argument like `introduction` environment. In addition, the current environment will automatically appear in the catalogue, but not in the header and footer (to be resolved).
-
-
-
